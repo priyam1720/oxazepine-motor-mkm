@@ -1,0 +1,47 @@
+{
+  "all_checks_passed": true,
+  "w3.0": {
+    "label": "3.0 mM, held constant (solubility)",
+    "water_mM": 3.0,
+    "mode": "constant",
+    "complexes": true,
+    "ee_dft": 7.2439660413405385,
+    "ch_limit": 85.26629802756138,
+    "ratio_dft": 0.006936701434877152,
+    "R1_at_limit": 13.431483230590821,
+    "lowering": 4.448516769409178
+  },
+  "w5": {
+    "label": "5 mM, held constant (main text)",
+    "water_mM": 5.0,
+    "mode": "constant",
+    "complexes": true,
+    "ee_dft": 4.525061562048408,
+    "ch_limit": 85.26629802756138,
+    "ratio_dft": 0.004225545434778434,
+    "R1_at_limit": 13.133290157318118,
+    "lowering": 4.746709842681881
+  },
+  "w5_nocplx": {
+    "label": "5 mM, held constant, no pre-reaction complexes",
+    "water_mM": 5.0,
+    "mode": "constant",
+    "complexes": false,
+    "ee_dft": 4.460187019014453,
+    "ch_limit": 85.26629802756138,
+    "ratio_dft": 0.004066225548007555,
+    "R1_at_limit": 13.121992568969727,
+    "lowering": 4.758007431030272
+  },
+  "w138.4": {
+    "label": "138.4 mM, fully dissolved and consumed",
+    "water_mM": 138.4,
+    "mode": "consumed",
+    "complexes": true,
+    "ee_dft": 0.3022757900021212,
+    "ch_limit": 85.26629802756138,
+    "ratio_dft": 0.0002983695102504203,
+    "R1_at_limit": 11.485365390777588,
+    "lowering": 6.394634609222411
+  }
+}

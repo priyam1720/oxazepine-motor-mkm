@@ -1,0 +1,30 @@
+{
+  "all_checks_passed": true,
+  "limit_percent": 0.5,
+  "benzene": {
+    "full": 79.46628865077773,
+    "ch_limit": 79.46176608593383,
+    "tests": {
+      "Re-face TSs removed (Si-face TSs only)": 79.64220396876026,
+      "Pre-reaction complexes removed": 79.46624267081287,
+      "Complex formation diffusion-limited (1e9 M-2 s-1), not pre-equilibrium": 79.44642214148236,
+      "k_diff = 1e8 instead of 1e9": 79.46148636586074,
+      "k_diff = 1e10 instead of 1e9": 79.47500133465071,
+      "Ring opening from the hemiaminal (R7, R8) 100 times slower": 79.94536766897447
+    },
+    "max_change": 0.47907901819674237
+  },
+  "naphthalene": {
+    "full": 4.525061562048408,
+    "ch_limit": 85.26629802756138,
+    "tests": {
+      "Re-face TSs removed (Si-face TSs only)": 4.5253196316589905,
+      "Pre-reaction complexes removed": 4.460187019014453,
+      "Complex formation diffusion-limited (1e9 M-2 s-1), not pre-equilibrium": 4.524847339491841,
+      "k_diff = 1e8 instead of 1e9": 4.525061562295264,
+      "k_diff = 1e10 instead of 1e9": 4.525061562226142,
+      "Ring opening from the hemiaminal (R7, R8) 100 times slower": 4.525186242477974
+    },
+    "max_change": 0.06487454303395523
+  }
+}

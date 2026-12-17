@@ -1,0 +1,13 @@
+step,reaction,TS,forward,reverse,k_forward,k_reverse,capped_at_k_diff,note
+R1,2a <=> 3a,TSa_rot1 + CPA + H2O,9.73,9.73,4.5827e+05,4.5827e+05,no,
+Rc2,2a + CPA + H2O <=> Int2a1(Si),no TS,0.00,2.80,6.2124e+12,5.5061e+10,no,no TS
+Rc3,3a + CPA + H2O <=> Int3a1(Si),no TS,0.00,1.93,6.2124e+12,2.3909e+11,no,no TS
+R2,Int2a1(Si) <=> Int2a2(Si),TS2a1(Si),11.95,12.68,1.0811e+04,3.1532e+03,no,
+R3,Int3a1(Si) <=> Int3a2(Si),TS3a1(Si),12.37,16.03,5.3209e+03,1.1046e+01,no,
+R2b,Int2a1(Si) <=> Int2a2(Si),TS2a1(Re),20.27,21.00,8.6149e-03,2.5128e-03,no,
+R3b,Int3a1(Si) <=> Int3a2(Si),TS3a1(Re),15.12,18.78,5.1313e+01,1.0652e-01,no,
+R4,Int2a2(Si) <=> 2a' + CPA,no TS,3.44,0.00,3.0093e+06,1.0000e+09,yes,no TS
+R5,Int3a2(Si) <=> 3a' + CPA,no TS,5.89,0.00,4.8150e+04,1.0000e+09,yes,no TS
+R6,2a' <=> 3a',TSa_rot2 + CPA,8.11,7.72,7.0565e+06,1.3629e+07,no,
+R7,Int2a2(Si) -> 1a'' + CPA,TS2a2,4.19,,5.2719e+09,,no,
+R8,Int3a2(Si) -> 4a'' + CPA,TS3a2,7.66,,1.5081e+07,,no,

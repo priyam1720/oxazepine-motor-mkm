@@ -1,0 +1,11 @@
+system,treatment,R1,TS_major,TS_minor
+benzene,harmonic,9.73,9.15,10.44
+benzene,G50,9.26,9.52,10.24
+benzene,G100,9.42,9.96,10.78
+benzene,G150,9.39,10.10,10.94
+benzene,T100,9.21,9.90,10.44
+naphthalene,harmonic,17.88,8.34,9.84
+naphthalene,G50,17.47,9.10,9.26
+naphthalene,G100,17.46,9.45,9.75
+naphthalene,G150,17.43,9.58,9.93
+naphthalene,T100,17.39,9.74,9.18

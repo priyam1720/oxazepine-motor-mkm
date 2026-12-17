@@ -1,0 +1,48 @@
+====================================================================================================
+  STEP 3 -- assumption tests (full model, M06-2X, 1 M, water 5.0 mM held constant)
+====================================================================================================
+
+-- input checks --
+  [PASS] benzene: no TS below its sides                                         none
+  [PASS] benzene: R2/R2b same reaction energy (network wiring)             0.000e+00
+  [PASS] benzene: R3/R3b same reaction energy (network wiring)             0.000e+00
+  [PASS] benzene: loop through both branches = 0 (network wiring)          1.332e-15
+  [PASS] naphthalene: no TS below its sides                                     none
+  [PASS] naphthalene: R2/R2b same reaction energy (network wiring)         1.776e-15
+  [PASS] naphthalene: R3/R3b same reaction energy (network wiring)         3.553e-15
+  [PASS] naphthalene: loop through both branches = 0 (network wiring)      3.997e-15
+  [PASS] functional file: M06-2X row = naphthalene profile                      same
+  [PASS] qRRHO file: harmonic benzene row = profile                             same
+  [PASS] qRRHO file: harmonic naphthalene row = profile                         same
+
+-- Benzene motor (2a/3a): full model ee 79.4663 % --
+  Re-face TSs removed (Si-face TSs only)                                 ee   79.6422 %   change +0.1759
+  Pre-reaction complexes removed                                         ee   79.4662 %   change -0.0000
+  Complex formation diffusion-limited (1e9 M-2 s-1), not pre-equilibrium ee   79.4464 %   change -0.0199
+  k_diff = 1e8 instead of 1e9                                            ee   79.4615 %   change -0.0048
+  k_diff = 1e10 instead of 1e9                                           ee   79.4750 %   change +0.0087
+  Ring opening from the hemiaminal (R7, R8) 100 times slower             ee   79.9454 %   change +0.4791
+
+-- Naphthalene model (2c/3c): full model ee 4.5251 % --
+  Re-face TSs removed (Si-face TSs only)                                 ee    4.5253 %   change +0.0003
+  Pre-reaction complexes removed                                         ee    4.4602 %   change -0.0649
+  Complex formation diffusion-limited (1e9 M-2 s-1), not pre-equilibrium ee    4.5248 %   change -0.0002
+  k_diff = 1e8 instead of 1e9                                            ee    4.5251 %   change +0.0000
+  k_diff = 1e10 instead of 1e9                                           ee    4.5251 %   change +0.0000
+  Ring opening from the hemiaminal (R7, R8) 100 times slower             ee    4.5252 %   change +0.0001
+
+-- CHECKS (a change below 0.5 % counts as no effect) --
+  [PASS] benzene: Re-face TSs removed (Si-face TSs only) (change, %)       1.759e-01
+  [PASS] benzene: Pre-reaction complexes removed (change, %)               4.598e-05
+  [PASS] benzene: Complex formation diffusion-limited (1e9 M-2 s (change, %)    1.987e-02
+  [PASS] benzene: k_diff = 1e8 instead of 1e9 (change, %)                  4.802e-03
+  [PASS] benzene: k_diff = 1e10 instead of 1e9 (change, %)                 8.713e-03
+  [PASS] benzene: Ring opening from the hemiaminal (R7, R8) 100  (change, %)    4.791e-01
+  [PASS] naphthalene: Re-face TSs removed (Si-face TSs only) (change, %)    2.581e-04
+  [PASS] naphthalene: Pre-reaction complexes removed (change, %)           6.487e-02
+  [PASS] naphthalene: Complex formation diffusion-limited (1e9 M-2 s (change, %)    2.142e-04
+  [PASS] naphthalene: k_diff = 1e8 instead of 1e9 (change, %)              2.469e-10
+  [PASS] naphthalene: k_diff = 1e10 instead of 1e9 (change, %)             1.777e-10
+  [PASS] naphthalene: Ring opening from the hemiaminal (R7, R8) 100  (change, %)    1.247e-04
+
+  CONCLUSION: every change moves the ee by less than 0.5 %: the ee is fixed at the first water addition. Only R1 against water addition matters (step 4), and a small model with only these steps is enough (steps 6-8).

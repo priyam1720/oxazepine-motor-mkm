@@ -1,0 +1,11 @@
+{
+  "all_checks_passed": true,
+  "level": "M06-2X",
+  "R1_dft": 17.88,
+  "ee_small": 4.525318375758805,
+  "ee_full": 4.525061562048408,
+  "ch_limit": 85.26702355984439,
+  "lowering_small": 4.746679134368893,
+  "lowering_full": 4.746709842681881,
+  "max_scan_difference": 0.001467367003769482
+}

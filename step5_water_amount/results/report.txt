@@ -1,0 +1,52 @@
+====================================================================================================
+  STEP 5 -- amount of dissolved water (naphthalene model, full model, M06-2X, 1 M)
+====================================================================================================
+
+-- input checks --
+  [PASS] benzene: no TS below its sides                                         none
+  [PASS] benzene: R2/R2b same reaction energy (network wiring)             0.000e+00
+  [PASS] benzene: R3/R3b same reaction energy (network wiring)             0.000e+00
+  [PASS] benzene: loop through both branches = 0 (network wiring)          1.332e-15
+  [PASS] naphthalene: no TS below its sides                                     none
+  [PASS] naphthalene: R2/R2b same reaction energy (network wiring)         1.776e-15
+  [PASS] naphthalene: R3/R3b same reaction energy (network wiring)         3.553e-15
+  [PASS] naphthalene: loop through both branches = 0 (network wiring)      3.997e-15
+  [PASS] functional file: M06-2X row = naphthalene profile                      same
+  [PASS] qRRHO file: harmonic benzene row = profile                             same
+  [PASS] qRRHO file: harmonic naphthalene row = profile                         same
+
+-- 3.0 mM, held constant (solubility) --
+  ee at DFT R1 7.2440 %   C-H limit 85.2663 %   rotation/addition 6.9367e-03   R1 at limit 13.43   lowering needed 4.45
+
+-- 5 mM, held constant (main text) --
+  ee at DFT R1 4.5251 %   C-H limit 85.2663 %   rotation/addition 4.2255e-03   R1 at limit 13.13   lowering needed 4.75
+
+-- 5 mM, held constant, no pre-reaction complexes --
+  ee at DFT R1 4.4602 %   C-H limit 85.2663 %   rotation/addition 4.0662e-03   R1 at limit 13.12   lowering needed 4.76
+
+-- 138.4 mM, fully dissolved and consumed --
+  ee at DFT R1 0.3023 %   C-H limit 85.2663 %   rotation/addition 2.9837e-04   R1 at limit 11.49   lowering needed 6.39
+
+-- CHECKS --
+  [PASS] w3.0: substrate conserved (max rel. error)                        6.590e-11
+  [PASS] w3.0: CPA conserved (max rel. error)                              9.314e-10
+  [PASS] w3.0: dissolved water held constant (max rel. error)              0.000e+00
+  [PASS] w3.0: most negative concentration (M)                            -1.136e-25
+  [PASS] w3.0: conversion at DFT R1 (%)                                    1.000e+02
+  [PASS] w5: substrate conserved (max rel. error)                          4.099e-11
+  [PASS] w5: CPA conserved (max rel. error)                                9.708e-10
+  [PASS] w5: dissolved water held constant (max rel. error)                0.000e+00
+  [PASS] w5: most negative concentration (M)                              -6.320e-24
+  [PASS] w5: conversion at DFT R1 (%)                                      1.000e+02
+  [PASS] w5_nocplx: substrate conserved (max rel. error)                   1.943e-15
+  [PASS] w5_nocplx: CPA conserved (max rel. error)                         1.041e-15
+  [PASS] w5_nocplx: dissolved water held constant (max rel. error)         0.000e+00
+  [PASS] w5_nocplx: most negative concentration (M)                       -2.881e-25
+  [PASS] w5_nocplx: conversion at DFT R1 (%)                               1.000e+02
+  [PASS] w138.4: substrate conserved (max rel. error)                      7.307e-11
+  [PASS] w138.4: CPA conserved (max rel. error)                            1.093e-09
+  [PASS] w138.4: water conserved (max rel. error)                          2.732e-11
+  [PASS] w138.4: most negative concentration (M)                          -1.019e-47
+  [PASS] w138.4: conversion at DFT R1 (%)                                  1.000e+02
+
+  CONCLUSION: the lowering needed is 4.45-6.39 kcal/mol for every amount of water; more water makes water addition faster, so the rotation must be lowered more.

@@ -1,0 +1,9 @@
+model,benzene_ee_percent,naphthalene_ee_percent
+"Full model (Si- and Re-face TSs, pre-reaction complexes)",79.466,4.525
+Re-face TSs removed (Si-face TSs only),79.642,4.525
+Pre-reaction complexes removed,79.466,4.460
+"Complex formation diffusion-limited (1e9 M-2 s-1), not pre-equilibrium",79.446,4.525
+k_diff = 1e8 instead of 1e9,79.461,4.525
+k_diff = 1e10 instead of 1e9,79.475,4.525
+"Ring opening from the hemiaminal (R7, R8) 100 times slower",79.945,4.525
+Curtin–Hammett limit,79.462,85.266

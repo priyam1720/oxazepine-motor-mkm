@@ -1,0 +1,28 @@
+{
+  "T_K": 298.15,
+  "time_h": 12.0,
+  "k_diff": 1.0e9,
+  "complex_formation": "pre-equilibrium",
+  "lowering_relative_tolerance": 0.00586,
+  "naphthalene": {
+    "x": "c",
+    "label": "Naphthalene model (2c/3c)",
+    "sub2_mM": 25.0,
+    "sub3_mM": 25.0,
+    "CPA_mM": 5.0,
+    "exp_ee_percent": 88.0
+  },
+  "benzene": {
+    "x": "a",
+    "label": "Benzene motor (2a/3a)",
+    "sub2_mM": 50.0,
+    "sub3_mM": 50.0,
+    "CPA_mM": 10.0,
+    "exp_ee_percent": null
+  },
+  "water_mM": {
+    "main": 5.0,
+    "solubility": 3.0,
+    "all_added": 138.4
+  }
+}

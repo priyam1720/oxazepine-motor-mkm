@@ -1,0 +1,17 @@
+key,G_kcal_mol,species,note
+2x+CPA+H2O,0.00,2c + CPA + H2O,reference (separated reactants)
+3x+CPA+H2O,0.00,3c + CPA + H2O,
+TSx_rot1,17.88,TSc_rot1 + CPA + H2O,rotation 2c <-> 3c
+Int2x1(Si),-2.35,Int2c1(Si),pre-reaction complex
+Int3x1(Si),-3.30,Int3c1(Si),pre-reaction complex
+TS2x1(Si),8.34,TS2c1(Si),water addition (major)
+TS3x1(Si),9.84,TS3c1(Si),water addition (minor)
+TS2x1(Re),16.13,TS2c1(Re),water addition (Re face)
+TS3x1(Re),15.65,TS3c1(Re),water addition (Re face)
+Int2x2(Si),-7.41,Int2c2(Si),hemiaminal with CPA bound
+Int3x2(Si),-7.24,Int3c2(Si),hemiaminal with CPA bound
+2x'+CPA,-1.22,2c' + CPA,free hemiaminal + CPA
+3x'+CPA,-0.68,3c' + CPA,free hemiaminal + CPA
+TSx_rot2+CPA,20.44,TSc_rot2 + CPA,rotation 2c' <-> 3c'
+TS2x2,-1.15,TS2c2,ring opening
+TS3x2,-0.94,TS3c2,ring opening

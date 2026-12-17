@@ -1,0 +1,85 @@
+====================================================================================================
+  STEP 1 -- input check (M06-2X profiles, 1 M, kcal/mol)
+====================================================================================================
+
+-- input checks --
+  [PASS] benzene: no TS below its sides                                         none
+  [PASS] benzene: R2/R2b same reaction energy (network wiring)             0.000e+00
+  [PASS] benzene: R3/R3b same reaction energy (network wiring)             0.000e+00
+  [PASS] benzene: loop through both branches = 0 (network wiring)          1.332e-15
+  [PASS] naphthalene: no TS below its sides                                     none
+  [PASS] naphthalene: R2/R2b same reaction energy (network wiring)         1.776e-15
+  [PASS] naphthalene: R3/R3b same reaction energy (network wiring)         3.553e-15
+  [PASS] naphthalene: loop through both branches = 0 (network wiring)      3.997e-15
+  [PASS] functional file: M06-2X row = naphthalene profile                      same
+  [PASS] qRRHO file: harmonic benzene row = profile                             same
+  [PASS] qRRHO file: harmonic naphthalene row = profile                         same
+
+-- Benzene motor (2a/3a): species energies --
+  2a + CPA + H2O                 0.00
+  3a + CPA + H2O                 0.00
+  TSa_rot1 + CPA + H2O           9.73
+  Int2a1(Si)                    -2.80
+  Int3a1(Si)                    -1.93
+  TS2a1(Si)                      9.15
+  TS3a1(Si)                     10.44
+  TS2a1(Re)                     17.47
+  TS3a1(Re)                     13.19
+  Int2a2(Si)                    -3.53
+  Int3a2(Si)                    -5.59
+  2a' + CPA                     -0.09
+  3a' + CPA                      0.30
+  TSa_rot2 + CPA                 8.02
+  TS2a2                          0.66
+  TS3a2                          2.07
+
+-- benzene: barriers (forward, reverse) and rate constants (Table S18) --
+  R1   2a <=> 3a                          TSa_rot1 + CPA + H2O     9.73   9.73  kf  4.583e+05  kr  4.583e+05
+  Rc2  2a + CPA + H2O <=> Int2a1(Si)      no TS                    0.00   2.80  kf  6.212e+12  kr  5.506e+10
+  Rc3  3a + CPA + H2O <=> Int3a1(Si)      no TS                    0.00   1.93  kf  6.212e+12  kr  2.391e+11
+  R2   Int2a1(Si) <=> Int2a2(Si)          TS2a1(Si)               11.95  12.68  kf  1.081e+04  kr  3.153e+03
+  R3   Int3a1(Si) <=> Int3a2(Si)          TS3a1(Si)               12.37  16.03  kf  5.321e+03  kr  1.105e+01
+  R2b  Int2a1(Si) <=> Int2a2(Si)          TS2a1(Re)               20.27  21.00  kf  8.615e-03  kr  2.513e-03
+  R3b  Int3a1(Si) <=> Int3a2(Si)          TS3a1(Re)               15.12  18.78  kf  5.131e+01  kr  1.065e-01
+  R4   Int2a2(Si) <=> 2a' + CPA           no TS                    3.44   0.00  kf  3.009e+06  kr  1.000e+09  (k_diff)
+  R5   Int3a2(Si) <=> 3a' + CPA           no TS                    5.89   0.00  kf  4.815e+04  kr  1.000e+09  (k_diff)
+  R6   2a' <=> 3a'                        TSa_rot2 + CPA           8.11   7.72  kf  7.057e+06  kr  1.363e+07
+  R7   Int2a2(Si) -> 1a'' + CPA           TS2a2                    4.19    ---  kf  5.272e+09  kr        ---
+  R8   Int3a2(Si) -> 4a'' + CPA           TS3a2                    7.66    ---  kf  1.508e+07  kr        ---
+
+-- Naphthalene model (2c/3c): species energies --
+  2c + CPA + H2O                 0.00
+  3c + CPA + H2O                 0.00
+  TSc_rot1 + CPA + H2O          17.88
+  Int2c1(Si)                    -2.35
+  Int3c1(Si)                    -3.30
+  TS2c1(Si)                      8.34
+  TS3c1(Si)                      9.84
+  TS2c1(Re)                     16.13
+  TS3c1(Re)                     15.65
+  Int2c2(Si)                    -7.41
+  Int3c2(Si)                    -7.24
+  2c' + CPA                     -1.22
+  3c' + CPA                     -0.68
+  TSc_rot2 + CPA                20.44
+  TS2c2                         -1.15
+  TS3c2                         -0.94
+
+-- naphthalene: barriers (forward, reverse) and rate constants (Table S18) --
+  R1   2c <=> 3c                          TSc_rot1 + CPA + H2O    17.88  17.88  kf  4.866e-01  kr  4.866e-01
+  Rc2  2c + CPA + H2O <=> Int2c1(Si)      no TS                    0.00   2.35  kf  6.212e+12  kr  1.177e+11
+  Rc3  3c + CPA + H2O <=> Int3c1(Si)      no TS                    0.00   3.30  kf  6.212e+12  kr  2.368e+10
+  R2   Int2c1(Si) <=> Int2c2(Si)          TS2c1(Si)               10.69  15.75  kf  9.066e+04  kr  1.772e+01
+  R3   Int3c1(Si) <=> Int3c2(Si)          TS3c1(Si)               13.14  17.08  kf  1.451e+03  kr  1.877e+00
+  R2b  Int2c1(Si) <=> Int2c2(Si)          TS2c1(Re)               18.48  23.54  kf  1.767e-01  kr  3.454e-05
+  R3b  Int3c1(Si) <=> Int3c2(Si)          TS3c1(Re)               18.95  22.89  kf  7.995e-02  kr  1.035e-04
+  R4   Int2c2(Si) <=> 2c' + CPA           no TS                    6.19   0.00  kf  2.902e+04  kr  1.000e+09  (k_diff)
+  R5   Int3c2(Si) <=> 3c' + CPA           no TS                    6.56   0.00  kf  1.554e+04  kr  1.000e+09  (k_diff)
+  R6   2c' <=> 3c'                        TSc_rot2 + CPA          21.66  21.12  kf  8.248e-04  kr  2.052e-03
+  R7   Int2c2(Si) -> 1c'' + CPA           TS2c2                    6.26    ---  kf  1.602e+08  kr        ---
+  R8   Int3c2(Si) -> 4c'' + CPA           TS3c2                    6.30    ---  kf  1.497e+08  kr        ---
+
+  NOTE: Re-face TSs (R2b/R3b) are connected to the Si-face complex and hemiaminal of the same branch,
+        because the Re-face complexes and hemiaminals were not computed (lumped; Re-face flux < 0.2 %, step 3).
+
+  OVERALL: ALL INPUT CHECKS PASSED

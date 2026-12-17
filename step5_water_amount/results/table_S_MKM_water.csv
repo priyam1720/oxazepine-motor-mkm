@@ -1,0 +1,5 @@
+dissolved_water,ee_at_DFT_R1_percent,rotation_over_addition,R1_at_limit,lowering_needed
+"3.0 mM, held constant (solubility)",7.24,6.94e-03,13.43,4.45
+"5 mM, held constant (main text)",4.53,4.23e-03,13.13,4.75
+"5 mM, held constant, no pre-reaction complexes",4.46,4.07e-03,13.12,4.76
+"138.4 mM, fully dissolved and consumed",0.30,2.98e-04,11.49,6.39

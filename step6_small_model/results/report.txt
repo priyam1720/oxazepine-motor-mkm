@@ -1,0 +1,36 @@
+====================================================================================================
+  STEP 6 -- small model vs full model (naphthalene, M06-2X, 1 M, water 5.0 mM constant)
+====================================================================================================
+
+-- input checks --
+  [PASS] benzene: no TS below its sides                                         none
+  [PASS] benzene: R2/R2b same reaction energy (network wiring)             0.000e+00
+  [PASS] benzene: R3/R3b same reaction energy (network wiring)             0.000e+00
+  [PASS] benzene: loop through both branches = 0 (network wiring)          1.332e-15
+  [PASS] naphthalene: no TS below its sides                                     none
+  [PASS] naphthalene: R2/R2b same reaction energy (network wiring)         1.776e-15
+  [PASS] naphthalene: R3/R3b same reaction energy (network wiring)         3.553e-15
+  [PASS] naphthalene: loop through both branches = 0 (network wiring)      3.997e-15
+  [PASS] functional file: M06-2X row = naphthalene profile                      same
+  [PASS] qRRHO file: harmonic benzene row = profile                             same
+  [PASS] qRRHO file: harmonic naphthalene row = profile                         same
+  small model: R1; 2c/3c + CPA + H2O <=> Int2c1(Si)/Int3c1(Si); Int -> product (Si-face TS, irreversible)
+
+                                          small       full
+  ee at DFT R1 (%)                       4.5253     4.5251
+  Curtin-Hammett limit (%)              85.2670    85.2663
+  R1 at the limit                         13.13      13.13
+  lowering needed (kcal/mol)               4.75       4.75
+  effective barrier, 2c (kcal/mol)        14.64      14.64
+  largest ee difference along the whole R1 scan: 0.001 %
+
+-- CHECKS --
+  [PASS] substrate conserved (max rel. error)                              3.685e-11
+  [PASS] CPA conserved (max rel. error)                                    5.268e-10
+  [PASS] dissolved water held constant (max rel. error)                    0.000e+00
+  [PASS] most negative concentration (M)                                  -9.587e-22
+  [PASS] solver spread, small model (%)                                    7.362e-09
+  [PASS] ee small - ee full at DFT R1 (%), must be < 0.1                   2.568e-04
+  [PASS] lowering small - full (kcal/mol), must be < 0.2                   3.071e-05
+
+  CONCLUSION: the small model gives the same ee and lowering as the full model, so it can be used for the other functionals (step 7) and for qRRHO (step 8).

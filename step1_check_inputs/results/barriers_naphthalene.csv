@@ -1,0 +1,13 @@
+step,reaction,TS,forward,reverse,k_forward,k_reverse,capped_at_k_diff,note
+R1,2c <=> 3c,TSc_rot1 + CPA + H2O,17.88,17.88,4.8655e-01,4.8655e-01,no,
+Rc2,2c + CPA + H2O <=> Int2c1(Si),no TS,0.00,2.35,6.2124e+12,1.1768e+11,no,no TS
+Rc3,3c + CPA + H2O <=> Int3c1(Si),no TS,0.00,3.30,6.2124e+12,2.3678e+10,no,no TS
+R2,Int2c1(Si) <=> Int2c2(Si),TS2c1(Si),10.69,15.75,9.0665e+04,1.7719e+01,no,
+R3,Int3c1(Si) <=> Int3c2(Si),TS3c1(Si),13.14,17.08,1.4507e+03,1.8773e+00,no,
+R2b,Int2c1(Si) <=> Int2c2(Si),TS2c1(Re),18.48,23.54,1.7674e-01,3.4540e-05,no,
+R3b,Int3c1(Si) <=> Int3c2(Si),TS3c1(Re),18.95,22.89,7.9949e-02,1.0346e-04,no,
+R4,Int2c2(Si) <=> 2c' + CPA,no TS,6.19,0.00,2.9020e+04,1.0000e+09,yes,no TS
+R5,Int3c2(Si) <=> 3c' + CPA,no TS,6.56,0.00,1.5541e+04,1.0000e+09,yes,no TS
+R6,2c' <=> 3c',TSc_rot2 + CPA,21.66,21.12,8.2484e-04,2.0521e-03,no,
+R7,Int2c2(Si) -> 1c'' + CPA,TS2c2,6.26,,1.6020e+08,,no,
+R8,Int3c2(Si) -> 4c'' + CPA,TS3c2,6.30,,1.4974e+08,,no,

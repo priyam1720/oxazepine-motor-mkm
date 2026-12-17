@@ -1,0 +1,51 @@
+====================================================================================================
+  STEP 7 -- small model at four levels of theory (naphthalene model, 1 M, water 5.0 mM constant)
+====================================================================================================
+
+-- input checks --
+  [PASS] benzene: no TS below its sides                                         none
+  [PASS] benzene: R2/R2b same reaction energy (network wiring)             0.000e+00
+  [PASS] benzene: R3/R3b same reaction energy (network wiring)             0.000e+00
+  [PASS] benzene: loop through both branches = 0 (network wiring)          1.332e-15
+  [PASS] naphthalene: no TS below its sides                                     none
+  [PASS] naphthalene: R2/R2b same reaction energy (network wiring)         1.776e-15
+  [PASS] naphthalene: R3/R3b same reaction energy (network wiring)         3.553e-15
+  [PASS] naphthalene: loop through both branches = 0 (network wiring)      3.997e-15
+  [PASS] functional file: M06-2X row = naphthalene profile                      same
+  [PASS] qRRHO file: harmonic benzene row = profile                             same
+  [PASS] qRRHO file: harmonic naphthalene row = profile                         same
+  energies relative to 2c/3c + CPA + H2O; def2-TZVP SMD(cyclohexane) single points on M06-2X/def2-SVP geometries
+
+  level              R1  Int2c1  Int3c1  TS2c1  TS3c1   ddG   eff.    ee %  limit % lowering k_rot/k_add
+  M06-2X          17.88   -2.35   -3.30   8.34   9.84  1.50  14.64    4.53    85.27     4.75   4.226e-03
+  ωB97X-D         17.70    0.01   -1.11   9.05  10.04  0.99  15.33    7.07    68.34     4.32   1.828e-02
+  B3LYP-D3        16.21   -2.57   -4.14   6.88   8.02  1.14  13.24    3.42    74.52     4.83   6.618e-03
+  B3LYP-D3(BJ)    16.23   -2.27   -3.68   6.50   7.46  0.96  12.82    1.21    66.97     5.41   3.149e-03
+
+-- CHECKS --
+  [PASS] M06-2X: substrate conserved (max rel. error)                      3.685e-11
+  [PASS] M06-2X: CPA conserved (max rel. error)                            5.268e-10
+  [PASS] M06-2X: dissolved water held constant (max rel. error)            0.000e+00
+  [PASS] M06-2X: most negative concentration (M)                          -9.587e-22
+  [PASS] M06-2X: full conversion at every scan point (min %)               1.000e+02
+  [PASS] M06-2X: lowering found                                            4.747e+00
+  [PASS] ωB97X-D: substrate conserved (max rel. error)                     8.273e-11
+  [PASS] ωB97X-D: CPA conserved (max rel. error)                           1.268e-09
+  [PASS] ωB97X-D: dissolved water held constant (max rel. error)           0.000e+00
+  [PASS] ωB97X-D: most negative concentration (M)                         -3.143e-24
+  [PASS] ωB97X-D: full conversion at every scan point (min %)              1.000e+02
+  [PASS] ωB97X-D: lowering found                                           4.321e+00
+  [PASS] B3LYP-D3: substrate conserved (max rel. error)                    1.742e-12
+  [PASS] B3LYP-D3: CPA conserved (max rel. error)                          1.988e-11
+  [PASS] B3LYP-D3: dissolved water held constant (max rel. error)          0.000e+00
+  [PASS] B3LYP-D3: most negative concentration (M)                        -1.013e-22
+  [PASS] B3LYP-D3: full conversion at every scan point (min %)             1.000e+02
+  [PASS] B3LYP-D3: lowering found                                          4.833e+00
+  [PASS] B3LYP-D3(BJ): substrate conserved (max rel. error)                6.933e-13
+  [PASS] B3LYP-D3(BJ): CPA conserved (max rel. error)                      1.640e-11
+  [PASS] B3LYP-D3(BJ): dissolved water held constant (max rel. error)      0.000e+00
+  [PASS] B3LYP-D3(BJ): most negative concentration (M)                    -2.494e-22
+  [PASS] B3LYP-D3(BJ): full conversion at every scan point (min %)         1.000e+02
+  [PASS] B3LYP-D3(BJ): lowering found                                      5.408e+00
+
+  CONCLUSION: at every level the rotation is slower than water addition (gap R1 - effective barrier 2.37-3.41); ee 1.2-7.1 %; lowering needed 4.32-5.41 kcal/mol.
