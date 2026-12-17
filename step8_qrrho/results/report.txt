@@ -1,0 +1,108 @@
+====================================================================================================
+  STEP 8 -- small model without complexes, harmonic and qRRHO free energies (1 M, water 5.0 mM constant)
+====================================================================================================
+
+-- input checks --
+  [PASS] benzene: no TS below its sides                                         none
+  [PASS] benzene: R2/R2b same reaction energy (network wiring)             0.000e+00
+  [PASS] benzene: R3/R3b same reaction energy (network wiring)             0.000e+00
+  [PASS] benzene: loop through both branches = 0 (network wiring)          1.332e-15
+  [PASS] naphthalene: no TS below its sides                                     none
+  [PASS] naphthalene: R2/R2b same reaction energy (network wiring)         1.776e-15
+  [PASS] naphthalene: R3/R3b same reaction energy (network wiring)         3.553e-15
+  [PASS] naphthalene: loop through both branches = 0 (network wiring)      3.997e-15
+  [PASS] functional file: M06-2X row = naphthalene profile                      same
+  [PASS] qRRHO file: harmonic benzene row = profile                             same
+  [PASS] qRRHO file: harmonic naphthalene row = profile                         same
+  benzene: full model ee 79.4663 %, without complexes 79.4662 % (change -0.0000)
+  naphthalene: full model ee 4.5251 %, without complexes 4.4602 % (change -0.0649)
+  note: the small model has only the Si-face TSs. For benzene its limit (Si only) is 0.18 % higher than the
+        full-model limit (Si + Re); for naphthalene the Re-face TSs make no difference.
+
+  system       treatment     R1  TS maj  TS min    ddG     ee % exact ee %  limit % k_rot/k_add lowering
+  benzene      harmonic    9.73    9.15   10.44   1.29   79.637     79.637    79.64   7.514e+03     0.00
+  benzene      G50         9.26    9.52   10.24   0.72   54.244     54.244    54.24   3.102e+04     0.00
+  benzene      G100        9.42    9.96   10.78   0.82   59.926     59.926    59.93   4.976e+04     0.00
+  benzene      G150        9.39   10.10   10.94   0.84   60.997     60.997    61.00   6.629e+04     0.00
+  benzene      T100        9.21    9.90   10.44   0.54   42.658     42.658    42.66   6.409e+04     0.00
+  naphthalene  harmonic   17.88    8.34    9.84   1.50    4.460      4.460    85.27   4.066e-03     4.76
+  naphthalene  G50        17.47    9.10    9.26   0.16    0.851      0.851    13.42   2.930e-02     4.64
+  naphthalene  G100       17.46    9.45    9.75   0.30    3.102      3.102    24.79   5.379e-02     4.19
+  naphthalene  G150       17.43    9.58    9.93   0.35    4.738      4.738    28.71   7.046e-02     4.00
+  naphthalene  T100       17.39    9.74    9.18  -0.56   -5.310     -5.310   -44.03   3.838e-02     4.22
+
+-- CHECKS --
+  [PASS] benzene: effect of leaving out the complexes (%) < 0.1            4.598e-05
+  [PASS] naphthalene: effect of leaving out the complexes (%) < 0.1        6.487e-02
+  [PASS] benzene harmonic: substrate conserved (max rel. error)            1.636e-13
+  [PASS] benzene harmonic: CPA conserved (max rel. error)                  0.000e+00
+  [PASS] benzene harmonic: dissolved water held constant (max rel. error)    0.000e+00
+  [PASS] benzene harmonic: most negative concentration (M)                -4.064e-28
+  [PASS] benzene harmonic: ODE ee = exact ee (%)                           1.421e-14
+  [PASS] benzene harmonic: full conversion at every scan point (min %)     1.000e+02
+  [PASS] benzene harmonic: lowering found                                  0.000e+00
+  [PASS] benzene G50: substrate conserved (max rel. error)                 2.413e-13
+  [PASS] benzene G50: CPA conserved (max rel. error)                       0.000e+00
+  [PASS] benzene G50: dissolved water held constant (max rel. error)       0.000e+00
+  [PASS] benzene G50: most negative concentration (M)                     -2.014e-26
+  [PASS] benzene G50: ODE ee = exact ee (%)                                4.263e-14
+  [PASS] benzene G50: full conversion at every scan point (min %)          1.000e+02
+  [PASS] benzene G50: lowering found                                       0.000e+00
+  [PASS] benzene G100: substrate conserved (max rel. error)                2.141e-13
+  [PASS] benzene G100: CPA conserved (max rel. error)                      0.000e+00
+  [PASS] benzene G100: dissolved water held constant (max rel. error)      0.000e+00
+  [PASS] benzene G100: most negative concentration (M)                    -4.282e-22
+  [PASS] benzene G100: ODE ee = exact ee (%)                               2.132e-14
+  [PASS] benzene G100: full conversion at every scan point (min %)         1.000e+02
+  [PASS] benzene G100: lowering found                                      0.000e+00
+  [PASS] benzene G150: substrate conserved (max rel. error)                5.973e-13
+  [PASS] benzene G150: CPA conserved (max rel. error)                      0.000e+00
+  [PASS] benzene G150: dissolved water held constant (max rel. error)      0.000e+00
+  [PASS] benzene G150: most negative concentration (M)                    -8.944e-27
+  [PASS] benzene G150: ODE ee = exact ee (%)                               7.105e-15
+  [PASS] benzene G150: full conversion at every scan point (min %)         1.000e+02
+  [PASS] benzene G150: lowering found                                      0.000e+00
+  [PASS] benzene T100: substrate conserved (max rel. error)                2.284e-13
+  [PASS] benzene T100: CPA conserved (max rel. error)                      0.000e+00
+  [PASS] benzene T100: dissolved water held constant (max rel. error)      0.000e+00
+  [PASS] benzene T100: most negative concentration (M)                    -5.921e-26
+  [PASS] benzene T100: ODE ee = exact ee (%)                               7.105e-15
+  [PASS] benzene T100: full conversion at every scan point (min %)         1.000e+02
+  [PASS] benzene T100: lowering found                                      0.000e+00
+  [PASS] naphthalene harmonic: substrate conserved (max rel. error)        2.359e-15
+  [PASS] naphthalene harmonic: CPA conserved (max rel. error)              0.000e+00
+  [PASS] naphthalene harmonic: dissolved water held constant (max rel. error)    0.000e+00
+  [PASS] naphthalene harmonic: most negative concentration (M)            -8.412e-25
+  [PASS] naphthalene harmonic: ODE ee = exact ee (%)                       2.487e-14
+  [PASS] naphthalene harmonic: full conversion at every scan point (min %)    1.000e+02
+  [PASS] naphthalene harmonic: lowering found                              4.758e+00
+  [PASS] naphthalene G50: substrate conserved (max rel. error)             1.249e-15
+  [PASS] naphthalene G50: CPA conserved (max rel. error)                   0.000e+00
+  [PASS] naphthalene G50: dissolved water held constant (max rel. error)    0.000e+00
+  [PASS] naphthalene G50: most negative concentration (M)                 -3.255e-23
+  [PASS] naphthalene G50: ODE ee = exact ee (%)                            1.796e-13
+  [PASS] naphthalene G50: full conversion at every scan point (min %)      1.000e+02
+  [PASS] naphthalene G50: lowering found                                   4.637e+00
+  [PASS] naphthalene G100: substrate conserved (max rel. error)            8.327e-16
+  [PASS] naphthalene G100: CPA conserved (max rel. error)                  0.000e+00
+  [PASS] naphthalene G100: dissolved water held constant (max rel. error)    0.000e+00
+  [PASS] naphthalene G100: most negative concentration (M)                -3.643e-23
+  [PASS] naphthalene G100: ODE ee = exact ee (%)                           5.773e-14
+  [PASS] naphthalene G100: full conversion at every scan point (min %)     1.000e+02
+  [PASS] naphthalene G100: lowering found                                  4.194e+00
+  [PASS] naphthalene G150: substrate conserved (max rel. error)            9.714e-16
+  [PASS] naphthalene G150: CPA conserved (max rel. error)                  0.000e+00
+  [PASS] naphthalene G150: dissolved water held constant (max rel. error)    0.000e+00
+  [PASS] naphthalene G150: most negative concentration (M)                -5.414e-25
+  [PASS] naphthalene G150: ODE ee = exact ee (%)                           4.530e-14
+  [PASS] naphthalene G150: full conversion at every scan point (min %)     1.000e+02
+  [PASS] naphthalene G150: lowering found                                  4.002e+00
+  [PASS] naphthalene T100: substrate conserved (max rel. error)            9.714e-16
+  [PASS] naphthalene T100: CPA conserved (max rel. error)                  0.000e+00
+  [PASS] naphthalene T100: dissolved water held constant (max rel. error)    0.000e+00
+  [PASS] naphthalene T100: most negative concentration (M)                -3.624e-23
+  [PASS] naphthalene T100: ODE ee = exact ee (%)                           1.688e-14
+  [PASS] naphthalene T100: full conversion at every scan point (min %)     1.000e+02
+  [PASS] naphthalene T100: lowering found                                  4.219e+00
+
+  CONCLUSION: naphthalene -- with every treatment the rotation is 14-246 times slower than water addition and R1 must be lowered by 4.00-4.76 kcal/mol; benzene -- lowering needed 0.00 with every treatment (Curtin-Hammett control).

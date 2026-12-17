@@ -1,0 +1,11 @@
+system,treatment,ee_at_DFT_R1,rotation_over_addition,CH_limit,lowering_needed
+benzene,harmonic,79.64,7.5e+03,79.6,0.00
+benzene,G50,54.24,3.1e+04,54.2,0.00
+benzene,G100,59.93,5.0e+04,59.9,0.00
+benzene,G150,61.00,6.6e+04,61.0,0.00
+benzene,T100,42.66,6.4e+04,42.7,0.00
+naphthalene,harmonic,4.46,4.1e-03,85.3,4.76
+naphthalene,G50,0.85,2.9e-02,13.4,4.64
+naphthalene,G100,3.10,5.4e-02,24.8,4.19
+naphthalene,G150,4.74,7.0e-02,28.7,4.00
+naphthalene,T100,-5.31,3.8e-02,-44.0,4.22
